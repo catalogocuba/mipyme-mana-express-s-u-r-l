@@ -1,1 +1,58 @@
-{}
+{
+ "marca": {
+  "nombre": "MIPYME: MANÁ EXPRESS S.U.R.L"
+ },
+ "contacto": {
+  "whatsappPedidos": "5354686532",
+  "whatsapp": "5354686532",
+  "whatsapps": [
+   "5354686532"
+  ],
+  "pedidoA": "mis",
+  "canalPedido": "wa",
+  "domicilio": false,
+  "direccion": "MIPYME: MANÁ EXPRPASAJE 3 No. 407 LOS NUEVOS PINOS \t Teléfono:"
+ },
+ "horario": {
+  "zona": "America/Havana",
+  "modo": "horario",
+  "dias": {
+   "dom": null,
+   "lun": [
+    "09:00",
+    "18:00"
+   ],
+   "mar": [
+    "09:00",
+    "18:00"
+   ],
+   "mie": [
+    "09:00",
+    "18:00"
+   ],
+   "jue": [
+    "09:00",
+    "18:00"
+   ],
+   "vie": [
+    "09:00",
+    "18:00"
+   ],
+   "sab": [
+    "09:00",
+    "18:00"
+   ]
+  }
+ },
+ "monedas": {
+  "porDefecto": "CUP",
+  "lista": [],
+  "base": "CUP"
+ },
+ "firebase": {
+  "url": "https://catalogo-7f269-default-rtdb.europe-west1.firebasedatabase.app",
+  "slug": "mipyme-mana-express-s-u-r-l"
+ },
+ "categorias": [],
+ "productos": []
+}
